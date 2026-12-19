@@ -56,3 +56,5 @@ Current areas of interest include exposure data harmonization, ontology-based da
 ## Links
 
 [Google Scholar](https://scholar.google.com/citations?user=syBbSqUAAAAJ)
+
+[LinkedIn](https://www.linkedin.com/in/jinwoo-kim-a944852b6/) · [Substack](https://jinwookimresearch.substack.com)
